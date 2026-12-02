@@ -69,8 +69,8 @@ Spawn by `subagent_type` (`executor`, `architect`, `scout`, or `worker`, as
 [cost-discipline.md](references/cost-discipline.md) assigns each step), never a bare
 `model`, with the prompts in
 [delegation-templates.md](references/delegation-templates.md). A resume goes to the same
-agent by `SendMessage` while it is reachable. Codex CLI has neither (that file cites why):
-run each such step inline with the same prompt as its brief.
+agent by `SendMessage` while it is reachable. Where no sub-agent is available, run each
+such step inline with the same prompt as its brief.
 
 Everything the run generates lives under `<runstate>`, never in a checkout; record
 events as they happen with `run_record.py` ([run-record.md](references/run-record.md)).
@@ -133,7 +133,7 @@ One pass per branch before any PR, effort first: `medium` by default, `high` onl
 the triggers in [cost-discipline.md](references/cost-discipline.md), never `low` or
 `ultra`. `--fix` is serial-only; in parallel, numbered findings go to one `executor` per
 branch ([agent-review-fix.md](references/agent-review-fix.md)). Where `/code-review`
-cannot run (Codex CLI), a read-only `architect` reviews instead
+cannot run, a read-only `architect` reviews instead
 ([agent-review-fallback.md](references/agent-review-fallback.md)). Read what the fix
 changed, re-verify, push, record `--event review`.
 
