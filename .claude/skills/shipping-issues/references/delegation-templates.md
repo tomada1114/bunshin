@@ -99,7 +99,7 @@ still has to clear the repository's own viability gate before any of it runs.
 
 Prompt body: `agent-priority-research.md`.
 Fill its `{brace}` placeholders from the current repo and run count, then
-spawn it as `architect`.
+spawn it as `executor`.
 
 ## Implementation (step 3)
 

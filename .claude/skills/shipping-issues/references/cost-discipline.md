@@ -143,7 +143,7 @@ default and loses the tier's instructions.
 
 | Step | Tier | Why |
 |---|---|---|
-| 2 priority research | `architect` | ranking needs judgment: verifying unblock edges, overriding the heuristic, and a wrong label costs every later run |
+| 2 priority research | `executor` | ranking follows the written rubric over a backlog-wide digest, and a wide read runs on executor |
 | 3 implementation (and its resumes) | `executor` | a settled spec with a clear pass/fail |
 | 3 implementation of a foundational or design-bearing issue | `architect` | [below](#the-foundation-exception-architect-for-what-the-backlog-builds-on) |
 | 4 review fix (parallel mode) | `executor` | applying already-triaged findings |

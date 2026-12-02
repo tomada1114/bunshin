@@ -95,7 +95,7 @@ runs unasked; `labels: COMPLETE` skips step 2; `github: write=no` only reports.
 
 Three or fewer: read them against [priority-rubric.md](references/priority-rubric.md) and
 run `apply_priority_labels.py --backfill --set N=P0 --quiet`. More, or a close top two:
-one `architect` with [agent-priority-research.md](references/agent-priority-research.md).
+one `executor` with [agent-priority-research.md](references/agent-priority-research.md).
 Re-plan (`--refresh --record`) and go on without asking.
 
 ## 2b. Decide a design that gates the pick
