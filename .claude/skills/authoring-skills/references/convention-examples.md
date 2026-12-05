@@ -76,8 +76,8 @@ there is no command, with the reason; the bindings' API is linked
 
 Write:
 
-- "Codex CLI scans `.agents/skills` from the working directory up to the repository root
-  (https://learn.chatgpt.com/docs/build-skills, checked 2026-09-29)."
+- "Claude Code reads project skills from `.claude/skills/`
+  (https://code.claude.com/docs/en/skills, checked 2026-09-29)."
 - "E0382 is a use of a moved value (https://doc.rust-lang.org/error_codes/E0382.html)."
   (a concept link: no date needed)
 
@@ -130,8 +130,8 @@ tell whether a diff that breaks it matters.
 
 ## Sub-agent steps
 
-Write: "Hand the review to `architect` (`subagent_type: architect`); under Codex CLI,
-run the same review inline before merging."
+Write: "Hand the review to `architect` (`subagent_type: architect`); if no sub-agent
+is available, run the same review inline before merging."
 
 Avoid: a step that only works if a sub-agent exists, such as "the architect sub-agent
 will post its findings", with no inline path.

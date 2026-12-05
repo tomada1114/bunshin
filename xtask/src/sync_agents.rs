@@ -7,14 +7,12 @@
 //! cargo xtask sync-agents --check --staged   report drift in the git index (the pre-commit hook)
 //! ```
 //!
-//! Skills are authored once, under `.agents/skills/` — the path Codex CLI reads. Claude
-//! Code reads only `.claude/skills/`, so the same tree has to exist there too. It is a
-//! real, committed copy, never a symlink: a link does not survive a fresh clone on every
-//! platform, and Codex follows a linked directory into its subdirectories and registers a
-//! nested `references/SKILL.md` as a skill of its own. Both modes ignore `.DS_Store`,
-//! which Finder drops into any directory it has shown, and Python bytecode
-//! (`__pycache__/`, `*.pyc`), which a skill's bundled tests write when run directly; both
-//! are gitignored. They never write outside `.claude/skills/`.
+//! Skills are authored once, under `.agents/skills/`. Claude Code reads only
+//! `.claude/skills/`, so the same tree has to exist there too. It is a real, committed
+//! copy, never a symlink: a link does not survive a fresh clone on every platform. Both
+//! modes ignore `.DS_Store`, which Finder drops into any directory it has shown, and
+//! Python bytecode (`__pycache__/`, `*.pyc`), which a skill's bundled tests write when
+//! run directly; both are gitignored. They never write outside `.claude/skills/`.
 //!
 //! `--staged` judges what the commit will contain rather than the working tree: it
 //! compares the blob id and mode the index records under each tree, so staging an edited
