@@ -1,13 +1,13 @@
-//! Every skill under `.agents/skills/` loads in both Claude Code and Codex CLI, and
+//! Every skill under `.agents/skills/` loads in Claude Code, and
 //! `AGENTS.md`'s Skills table indexes exactly those skills. A skill with a stray key, a
-//! mismatched name, or a value Codex CLI's strict YAML parser rejects mirrors cleanly and
+//! mismatched name, or a value a strict YAML parser rejects mirrors cleanly and
 //! then silently never loads; one with no row is never found by a reader.
 //!
 //! For each directory `.agents/skills/<dir>/` (`.claude/skills/` is its byte-identical
 //! mirror, checked by `just agents-check`):
 //! - `<dir>/SKILL.md` opens with a `---` line and a later `---` line closes the block; the
 //!   block parses as YAML (duplicate keys rejected) into a mapping of exactly `name` and
-//!   `description`. This approximates Codex CLI's own YAML parser, which this check does
+//!   `description`. This approximates a strict YAML parser, which this check does
 //!   not run: a skill found not to load there gets a test and a rule here;
 //! - `name` is a string equal to `<dir>`: lowercase letters, digits, and single hyphens,
 //!   at most 64 characters (the Agent Skills format);

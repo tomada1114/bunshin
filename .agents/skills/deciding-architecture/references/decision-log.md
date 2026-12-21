@@ -163,7 +163,7 @@ why), and **Sources** where an external fact carried weight.
 - **Decided:** every routine check uses `ScriptedLanguageModel`; the real adapter's
   contract is `#[ignore = "local machine: ..."]` and runs in `just test-local`.
 - **Rejected:** calling `fm` from `just check` — it fails inside a sandboxed agent's
-  process (`ModelManagerError 1008`, observed under Codex CLI's sandbox, 2026-10-02),
+  process (`ModelManagerError 1008`, observed under an agent CLI's sandbox, 2026-10-02),
   does not exist on a CI runner, and is slow and nondeterministic.
 
 ### 2026-10-02 — The template sample goes with the first real port
